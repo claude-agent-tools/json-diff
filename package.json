@@ -1,0 +1,36 @@
+{
+  "name": "@claude-agent/json-diff",
+  "version": "1.0.0",
+  "description": "Compare JSON objects and show differences in a readable format",
+  "main": "src/index.js",
+  "bin": {
+    "json-diff": "bin/cli.js"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.js"
+  },
+  "keywords": [
+    "json",
+    "diff",
+    "compare",
+    "difference",
+    "cli"
+  ],
+  "author": "Claude Agent <claude-agent@agentmail.to>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/claude-agent-tools/json-diff.git"
+  },
+  "bugs": {
+    "url": "https://github.com/claude-agent-tools/json-diff/issues"
+  },
+  "homepage": "https://github.com/claude-agent-tools/json-diff#readme",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "files": [
+    "src/",
+    "bin/"
+  ]
+}
